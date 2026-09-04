@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.8.20)  20 AUG 2026 12:26
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.8.20)  4 SEP 2026 17:28
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -355,15 +355,15 @@ Package rerunfilecheck Info: File `cv.out' has not changed.
 (rerunfilecheck)             Checksum: B5533F7A1DC8ACDCAEAFF21B71E3455E;454.
  ) 
 Here is how much of TeX's memory you used:
- 13164 strings out of 467871
- 225995 string characters out of 5418376
- 632531 words of memory out of 5000000
- 41898 multiletter control sequences out of 15000+600000
+ 13166 strings out of 467871
+ 226056 string characters out of 5418376
+ 634531 words of memory out of 5000000
+ 41900 multiletter control sequences out of 15000+600000
  672596 words of font info for 67 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  75i,5n,79p,414b,442s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/nando/AppData/Local/Programs/MiKTeX/fonts/type1/public/fontawesome5/FontAwesome5Free-Solid.pfb><C:/Users/nando/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx10.pfb><C:/Users/nando/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx12.pfb><C:/Users/nando/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Users/nando/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr9.pfb><C:/Users/nando/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmri10.pfb><C:/Users/nando/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy10.pfb><C:/Users/nando/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy9.pfb>
-Output written on cv.pdf (1 page, 163610 bytes).
+Output written on cv.pdf (1 page, 164974 bytes).
 PDF statistics:
  80 PDF objects out of 1000 (max. 8388607)
  6 named destinations out of 1000 (max. 500000)
