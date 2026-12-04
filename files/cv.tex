@@ -6,9 +6,9 @@
 \providecommand{\cvIntern}{0}  % 1 = internship version
 \providecommand{\cvNoDate}{0}  % 1 = drop M.S./B.S. dates
 
-% arXiv link for SWE-Fuzz: put the URL between the braces once it is public,
-% e.g. \def\swefuzzurl{https://arxiv.org/abs/2612.01234}. Empty = no link.
-\def\swefuzzurl{}
+% arXiv ID of SWE-Fuzz, e.g. \def\swefuzzid{2612.01234}. Empty = no link.
+% tools/set_arxiv_link.py (in the internship folder) fills it in and rebuilds.
+\def\swefuzzid{}
 
 \documentclass[10pt,letterpaper]{article}
 
@@ -46,9 +46,6 @@
 % Tight lists
 \setlist[itemize]{leftmargin=1.2em, itemsep=3pt, topsep=2pt}
 
-% Sub-heading inside Publications
-\newcommand{\pubgroup}[1]{\noindent{\color{primary}\textbf{\textit{#1}}}\par\vspace{0.3em}}
-
 \pagestyle{empty}
 
 \begin{document}
@@ -73,14 +70,12 @@
 \section{Research Interests}
 \vspace{0.1em}
 \noindent
-\textbf{Software Engineering (SE)} and \textbf{AI}, focusing on how coding agents can test mature software:
+\textbf{Software Engineering (SE)} and \textbf{AI}, from code language models to coding agents that test software:
 \begin{itemize}[itemsep=2.5pt, topsep=3pt]
-    \item \textbf{Coding Agents for Testing \& Fuzzing:} Off-the-shelf coding agents as autonomous fuzzers for large C/C++ systems (e.g., GCC, LLVM, PHP, SQLite, OpenSSL), compared with developer tests and fuzzers.
-    \item \textbf{Measuring What Agents Miss:} Benchmarks for test gaps that branch coverage does not show (untested paths and input values in covered code) and for catching defective commits before merge.
+    \item \textbf{Code Language Models for Software Quality} \textit{(earlier)}: Fine-tuned and probed code language models for vulnerability detection (LOSVER) and just-in-time defect prediction (ReDef).
+    \item \textbf{Coding Agents as Autonomous Fuzzers} \textit{(latest)}: Showed that off-the-shelf coding agents, given only coverage feedback, are strong autonomous fuzzers for large C/C++ systems such as GCC, LLVM, and SQLite (SWE-Fuzz).
+    \item \textbf{Benchmarks for Coding Agents} \textit{(ongoing)}: Whether agents can (i) close test gaps that branch coverage misses, such as untested paths and input values in covered code, and (ii) catch defective commits before merge.
 \end{itemize}
-\vspace{0.15em}
-\noindent
-Earlier work: vulnerability detection and just-in-time defect prediction with code language models.
 
 % -------------------- EDUCATION --------------------
 \section{Education}
@@ -109,15 +104,13 @@ Earlier work: vulnerability detection and just-in-time defect prediction with co
 \section{Publications}
 \vspace{0.1em}
 
-\pubgroup{Preprints}
 \noindent
 \textbf{[arXiv 2026]} \textbf{Doha Nam}$^{*}$, Yihan Yang$^{*}$, Chenyuan Yang, Lingming Zhang, and Yiling Lou. \hfill {\small $^{*}$Equal contribution}\\
 \null\quad ``\textbf{SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers}''\\
-\null\quad \ifx\swefuzzurl\empty\textit{arXiv preprint}\else\href{\swefuzzurl}{\textit{arXiv preprint}}\fi, 2026.\\
-\null\quad Found 339 previously unknown bugs in 25 software systems; maintainers have confirmed 119 and fixed 95.
+\null\quad \ifx\swefuzzid\empty\textit{arXiv preprint}\else\href{https://arxiv.org/abs/\swefuzzid}{\textit{arXiv preprint arXiv:\swefuzzid}}\fi, 2026.\\
+\null\quad \textcolor{accent}{\faBug\ \textbf{126 previously unknown bugs reported upstream: 119 confirmed and 95 fixed by maintainers}}
 
-\vspace{0.5em}
-\pubgroup{Peer-Reviewed Conference Papers}
+\vspace{0.6em}
 \noindent
 \textbf{[FSE 2026]} \textbf{Doha Nam}, Taehyoun Kim, Duksan Ryu, and Jongmoon Baik.\\
 \null\quad ``\textbf{ReDef: Do Code Language Models Truly Understand Code Changes for Just-in-Time Software}\\
