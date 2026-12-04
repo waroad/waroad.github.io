@@ -16,7 +16,7 @@ I study how coding agents can test mature software. Most recently, SWE-Fuzz<!--a
 Before UIUC, I received my M.S. from **KAIST**, advised by Prof. Jongmoon Baik, and my B.S. from **Kyungpook National University**.
 
 ## News
-* **[Dec 2026]** Our new preprint **SWE-Fuzz<!--arxiv-->** is on **arXiv**: coding agents as autonomous fuzzers for mature C/C++ software!
+* **[Dec 2026]** Our new preprint **SWE-Fuzz<!--arxiv-->** is on **arXiv**!
 * **[Aug 2026]** Started my Ph.D. journey at **UIUC**!
 * **[Mar 2026]** Our paper **[ReDef](https://dl.acm.org/doi/10.1145/3808179)** is accepted to **FSE 2026**!
 * **[Feb 2026]** Received the **Outstanding M.S. Thesis Award** from **KAIST**!
@@ -26,3 +26,9 @@ Before UIUC, I received my M.S. from **KAIST**, advised by Prof. Jongmoon Baik, 
 ## Service
 * **Program Committee:** SANER 2027 ([Agentic AI4SE Track](https://conf.researchr.org/track/saner-2027/saner-2027-agentic-ai4se-track))
 * **Journal Reviewer:** ACM Transactions on Software Engineering and Methodology (TOSEM)
+
+<style>
+  /* News / Service: slightly smaller so each item stays on one line */
+  h2#news + ul, h2#service + ul { font-size: 0.9em; }
+  h2#news + ul li, h2#service + ul li { margin-bottom: 0.25em; }
+</style>
