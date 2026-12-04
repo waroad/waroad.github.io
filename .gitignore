@@ -21,3 +21,16 @@ package-lock.json
 
 # Ignore files created by MacOS
 .DS_Store
+
+# LaTeX build files (CV sources live in files/)
+files/*.aux
+files/*.bbl
+files/*.blg
+files/*.log
+files/*.out
+files/*.synctex.gz
+files/*.fls
+files/*.fdb_latexmk
+# Internship CV versions are kept locally, not published on the site
+files/cv_expected_date.pdf
+files/cv_no_date.pdf

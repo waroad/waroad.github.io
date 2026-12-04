@@ -1,9 +1,21 @@
+% Doha Nam - CV (single source for all versions)
+%   cv.tex               -> cv.pdf               homepage version (linked from waroad.github.io)
+%   cv_expected_date.tex -> cv_expected_date.pdf internship version: expected graduation + availability
+%   cv_no_date.tex       -> cv_no_date.pdf       internship version without M.S./B.S. dates (Microsoft US etc.)
+% The two wrappers set the flags below and \input this file.
+\providecommand{\cvIntern}{0}  % 1 = internship version
+\providecommand{\cvNoDate}{0}  % 1 = drop M.S./B.S. dates
+
+% arXiv link for SWE-Fuzz: put the URL between the braces once it is public,
+% e.g. \def\swefuzzurl{https://arxiv.org/abs/2612.01234}. Empty = no link.
+\def\swefuzzurl{}
+
 \documentclass[10pt,letterpaper]{article}
 
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
-\usepackage[margin=0.75in, top=0.65in, bottom=0.65in]{geometry}
+\usepackage[margin=0.75in, top=0.6in, bottom=0.6in]{geometry}
 \usepackage{hyperref}
 \usepackage{xcolor}
 \usepackage{enumitem}
@@ -29,10 +41,13 @@
   {}{0em}
   {}[\vspace{-0.45em}\rule{\textwidth}{0.75pt}\vspace{-0.2em}]
 
-\titlespacing*{\section}{0pt}{13pt}{7pt}
+\titlespacing*{\section}{0pt}{11pt}{6pt}
 
 % Tight lists
 \setlist[itemize]{leftmargin=1.2em, itemsep=3pt, topsep=2pt}
+
+% Sub-heading inside Publications
+\newcommand{\pubgroup}[1]{\noindent{\color{primary}\textbf{\textit{#1}}}\par\vspace{0.3em}}
 
 \pagestyle{empty}
 
@@ -45,8 +60,12 @@
     {\small
         \href{mailto:dohanam2@illinois.edu}{dohanam2@illinois.edu} $\quad\vert\quad$
         \href{https://waroad.github.io}{waroad.github.io} $\quad\vert\quad$
-        \href{https://scholar.google.com/citations?user=eQ4Wo08AAAAJ}{Google Scholar}
+        \href{https://scholar.google.com/citations?user=eQ4Wo08AAAAJ}{Google Scholar} $\quad\vert\quad$
+        \href{https://github.com/waroad}{GitHub}
     }
+    \ifnum\cvIntern=1
+    \\[0.35em]{\small\textit{Internship availability: May -- Sep.\ 2027 (12+ weeks; start and end dates flexible)}}
+    \fi
 \end{center}
 \vspace{-0.3em}
 
@@ -54,43 +73,58 @@
 \section{Research Interests}
 \vspace{0.1em}
 \noindent
-\textbf{Software Engineering (SE)} and \textbf{Artificial Intelligence (AI)}, with a particular focus on:
+\textbf{Software Engineering (SE)} and \textbf{AI}, focusing on how coding agents can test mature software:
 \begin{itemize}[itemsep=2.5pt, topsep=3pt]
-    \item \textbf{LLM-based Autonomous Software Agents:} Developing reliable agentic workflows, interactive developer environments, and robust evaluation harnesses/benchmarks for end-to-end software automation.
-    \item \textbf{Code Intelligence \& Foundation Models:} Investigating how Large Language Models represent and reason over complex code dynamics, code modifications, and change semantics.
-    \item \textbf{Automated Software Quality \& Security:} Applying AI and agentic systems to automated vulnerability detection, defect prediction, software testing, and program repair.
+    \item \textbf{Coding Agents for Testing \& Fuzzing:} Off-the-shelf coding agents as autonomous fuzzers for large C/C++ systems (e.g., GCC, LLVM, PHP, SQLite, OpenSSL), compared with developer tests and fuzzers.
+    \item \textbf{Measuring What Agents Miss:} Benchmarks for test gaps that branch coverage does not show (untested paths and input values in covered code) and for catching defective commits before merge.
 \end{itemize}
+\vspace{0.15em}
+\noindent
+Earlier work: vulnerability detection and just-in-time defect prediction with code language models.
 
 % -------------------- EDUCATION --------------------
 \section{Education}
 
 \noindent
 \textbf{University of Illinois Urbana-Champaign (UIUC)} \hfill Urbana, IL, USA\\
+\ifnum\cvIntern=1
+\textit{Ph.D. Student \& Graduate Research Assistant in Computer Science} \hfill \textit{Aug. 2026 -- Present (Expected: May 2031)}\\
+\else
 \textit{Ph.D. Student in Computer Science} \hfill \textit{Aug. 2026 -- Present}\\
+\fi
 \null\quad $\bullet$ Co-advised by Prof. \href{https://yilinglou.github.io/}{Yiling Lou} and Prof. \href{https://lingming.cs.illinois.edu/}{Lingming Zhang}
 
 \vspace{0.6em}
 \noindent
 \textbf{Korea Advanced Institute of Science and Technology (KAIST)} \hfill Daejeon, South Korea\\
-\textit{M.S. in Computer Science} \hfill \textit{Mar. 2024 -- Feb. 2026}\\
+\textit{M.S. in Computer Science\ifnum\cvIntern=1{} (Graduate Student Researcher)\fi}\ifnum\cvNoDate=0{} \hfill \textit{Mar. 2024 -- Feb. 2026}\fi\\
 \null\quad $\bullet$ Advisor: Prof. Jongmoon Baik
 
 \vspace{0.6em}
 \noindent
 \textbf{Kyungpook National University} \hfill Daegu, South Korea\\
-\textit{B.S. in Computer Science and Engineering} \hfill \textit{Mar. 2018 -- Feb. 2024}
+\textit{B.S. in Computer Science and Engineering}\ifnum\cvNoDate=0{} \hfill \textit{Mar. 2018 -- Feb. 2024}\fi
 
 % -------------------- PUBLICATIONS --------------------
 \section{Publications}
-\vspace{0.2em}
+\vspace{0.1em}
 
+\pubgroup{Preprints}
+\noindent
+\textbf{[arXiv 2026]} \textbf{Doha Nam}$^{*}$, Yihan Yang$^{*}$, Chenyuan Yang, Lingming Zhang, and Yiling Lou. \hfill {\small $^{*}$Equal contribution}\\
+\null\quad ``\textbf{SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers}''\\
+\null\quad \ifx\swefuzzurl\empty\textit{arXiv preprint}\else\href{\swefuzzurl}{\textit{arXiv preprint}}\fi, 2026.\\
+\null\quad Found 339 previously unknown bugs in 25 software systems; maintainers have confirmed 119 and fixed 95.
+
+\vspace{0.5em}
+\pubgroup{Peer-Reviewed Conference Papers}
 \noindent
 \textbf{[FSE 2026]} \textbf{Doha Nam}, Taehyoun Kim, Duksan Ryu, and Jongmoon Baik.\\
 \null\quad ``\textbf{ReDef: Do Code Language Models Truly Understand Code Changes for Just-in-Time Software}\\
 \null\quad \textbf{Defect Prediction?}''\\
 \null\quad \textit{ACM International Conference on the Foundations of Software Engineering (FSE 2026)}, 2026.
 
-\vspace{0.65em}
+\vspace{0.6em}
 \noindent
 \textbf{[ASE 2025]} \textbf{Doha Nam} and Jongmoon Baik.\\
 \null\quad ``\textbf{LOSVER: Line-Level Modifiability Signal-Guided Vulnerability Detection and Classification}''\\
@@ -99,7 +133,7 @@
 
 % -------------------- AWARDS & HONORS --------------------
 \section{Awards \& Honors}
-\begin{itemize}[itemsep=4pt, topsep=3pt]
+\begin{itemize}[itemsep=2pt, topsep=3pt]
     \item \textbf{Outstanding M.S. Thesis Award}, Korea Advanced Institute of Science and Technology (KAIST) \hfill \textit{Feb. 2026}
     \item \textbf{ACM SIGSOFT Distinguished Paper Award}, IEEE/ACM ASE 2025 \hfill \textit{Nov. 2025}
 \end{itemize}
@@ -107,6 +141,7 @@
 \section*{Technical Skills}
 \begin{itemize}[leftmargin=*, label={}]
     \item \textbf{Programming:} Python, C/C++, Shell Scripting
+    \item \textbf{Testing \& Fuzzing:} gcov, pytest, AFL++, Sanitizers (ASan, UBSan), Coding Agents (Codex CLI, Claude Code)
     \item \textbf{ML/LLM Tools \& Methods:} PyTorch, Hugging Face (Transformers, PEFT), Code LLM (Qwen, CodeBERT)
 \end{itemize}
 
