@@ -22,3 +22,7 @@ Before UIUC, I received my M.S. from **KAIST**, advised by Prof. Jongmoon Baik, 
 * **[Feb 2026]** Received the **Outstanding M.S. Thesis Award** from **KAIST**!
 * **[Nov 2025]** Our paper **[LOSVER](https://doi.org/10.1109/ASE63991.2025.00092)** received the 🏆 **ACM SIGSOFT Distinguished Paper Award** at **ASE 2025**! 
 * **[Aug 2025]** Our paper **[LOSVER](https://doi.org/10.1109/ASE63991.2025.00092)** is accepted to **ASE 2025**!
+
+## Service
+* **Program Committee:** SANER 2027 ([Agentic AI4SE Track](https://conf.researchr.org/track/saner-2027/saner-2027-agentic-ai4se-track))
+* **Journal Reviewer:** ACM Transactions on Software Engineering and Methodology (TOSEM)
