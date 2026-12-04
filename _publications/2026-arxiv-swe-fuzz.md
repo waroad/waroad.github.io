@@ -3,7 +3,7 @@ title: "SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers"
 collection: publications
 category: preprints
 permalink: /publication/2026-arxiv-swe-fuzz
-date: 2026-12-05
+date: 2026-12-04
 venue: 'arXiv preprint'
 
 ---
