@@ -11,12 +11,12 @@ redirect_from:
 
 I am a Ph.D. student in Computer Science at the **University of Illinois Urbana-Champaign (UIUC)**, co-advised by Prof. [Yiling Lou](https://yilinglou.github.io/) and Prof. [Lingming Zhang](https://lingming.cs.illinois.edu/).
 
-I study how coding agents can test mature software. Most recently, [SWE-Fuzz](https://arxiv.org/abs/ARXIV_ID) showed that off-the-shelf coding agents, given only coverage feedback, can fuzz large C/C++ systems such as GCC, LLVM, and SQLite, covering more code than developer tests and state-of-the-art fuzzers. Maintainers have confirmed 119 of the 126 bugs we reported and have fixed 95 so far. I am now building benchmarks for what coding agents still miss: test gaps that code coverage does not reveal, and defective commits before they are merged. Earlier, I fine-tuned code language models for vulnerability detection ([LOSVER](https://doi.org/10.1109/ASE63991.2025.00092), ACM SIGSOFT Distinguished Paper Award at ASE 2025) and just-in-time defect prediction ([ReDef](https://dl.acm.org/doi/10.1145/3808179), FSE 2026).
+I study how coding agents can test mature software. Most recently, SWE-Fuzz<!--arxiv--> showed that off-the-shelf coding agents, given only coverage feedback, can fuzz large C/C++ systems such as GCC, LLVM, and SQLite, covering more code than developer tests and state-of-the-art fuzzers. Maintainers have confirmed 119 of the 126 bugs we reported and have fixed 95 so far. I am now building benchmarks for what coding agents still miss: test gaps that code coverage does not reveal, and defective commits before they are merged. Earlier, I fine-tuned code language models for vulnerability detection ([LOSVER](https://doi.org/10.1109/ASE63991.2025.00092), ACM SIGSOFT Distinguished Paper Award at ASE 2025) and just-in-time defect prediction ([ReDef](https://dl.acm.org/doi/10.1145/3808179), FSE 2026).
 
 Before UIUC, I received my M.S. from **KAIST**, advised by Prof. Jongmoon Baik, and my B.S. from **Kyungpook National University**.
 
 ## News
-* **[Dec 2026]** Our new preprint **[SWE-Fuzz](https://arxiv.org/abs/ARXIV_ID)** is on **arXiv**: coding agents as autonomous fuzzers for mature C/C++ software!
+* **[Dec 2026]** Our new preprint **SWE-Fuzz<!--arxiv-->** is on **arXiv**: coding agents as autonomous fuzzers for mature C/C++ software!
 * **[Aug 2026]** Started my Ph.D. journey at **UIUC**!
 * **[Mar 2026]** Our paper **[ReDef](https://dl.acm.org/doi/10.1145/3808179)** is accepted to **FSE 2026**!
 * **[Feb 2026]** Received the **Outstanding M.S. Thesis Award** from **KAIST**!
