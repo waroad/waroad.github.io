@@ -9,7 +9,7 @@ venue: 'arXiv preprint'
 ---
 
 **Doha Nam**<sup>*</sup>, Yihan Yang<sup>*</sup>, Chenyuan Yang, Lingming Zhang, and Yiling Lou (<sup>*</sup>equal contribution)<br>
-<!--arxiv-link-->
+[[arXiv]](https://arxiv.org/abs/2612.11350)<br>
 🐞 **126 previously unknown bugs reported upstream: 119 confirmed and 95 fixed by maintainers**
 <details class="abstract-toggle">
   <summary>[Abstract]</summary>
